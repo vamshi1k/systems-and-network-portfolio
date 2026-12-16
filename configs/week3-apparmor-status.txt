@@ -1,0 +1,38 @@
+newadmin@ops-01:~$ cat ~/week3-apparmor-status.txt
+apparmor module is loaded.
+25 profiles are loaded.
+9 profiles are in enforce mode.
+   /usr/lib/NetworkManager/nm-dhcp-client.action
+   /usr/lib/NetworkManager/nm-dhcp-helper
+   /usr/lib/connman/scripts/dhclient-script
+   /usr/lib/snapd/snap-confine
+   /{,usr/}sbin/dhclient
+   avahi-daemon
+   lsb_release
+   nvidia_modprobe
+   nvidia_modprobe//kmod
+16 profiles are in complain mode.
+   dnsmasq
+   dnsmasq//libvirt_leaseshelper
+   identd
+   klogd
+   mdnsd
+   nmbd
+   nscd
+   php-fpm
+   ping
+   samba-bgqd
+   smbd
+   smbldap-useradd
+   smbldap-useradd///etc/init.d/nscd
+   syslog-ng
+   syslogd
+   traceroute
+0 profiles are in kill mode.
+0 profiles are in unconfined mode.
+0 processes have profiles defined.
+0 processes are in enforce mode.
+0 processes are in complain mode.
+0 processes are unconfined but have a profile defined.
+0 processes are in mixed mode.
+0 processes are in kill mode.

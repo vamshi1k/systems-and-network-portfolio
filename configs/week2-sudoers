@@ -1,0 +1,2 @@
+newadmin@ops-01:~$ sudo cat /etc/sudoers.d/90-newadmin
+newadmin ALL=(root) /usr/bin/systemctl, /usr/bin/apt, /usr/bin/journalctl, /usr/sbin/visudo
